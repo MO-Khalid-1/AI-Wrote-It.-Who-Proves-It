@@ -2,7 +2,7 @@
 
 <img src="src/banner.svg" width="100%" alt="AI Wrote It. Who Proves It? by Mohamed Khalid, ITI AI Track">
 
-### [▶ Try the live demo](STREAMLIT_LINK) &nbsp;|&nbsp; [📊 Get the slides](https://drive.google.com/file/d/1GpipLTMMbbzERdH8MYy9Hlx84C_CZGuX/view?usp=sharing)
+### [▶ Try the live demo]([STREAMLIT_LINK](https://ai-wrote-it-who-proves-it.streamlit.app/)) &nbsp;|&nbsp; [📊 Get the slides](https://drive.google.com/file/d/1GpipLTMMbbzERdH8MYy9Hlx84C_CZGuX/view?usp=sharing)
 
 </div>
 
